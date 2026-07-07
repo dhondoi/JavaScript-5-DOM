@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Class Selector</title>
+  </head>
+  <body>
+    <!-- ID Selector
+● ID Selector merupakan selector yang digunakan untuk menyeleksi id yang sesuai selector
+● Untuk menggunakannya, kita bisa gunakan nama id diawali dengan karakter #
+● https://developer.mozilla.org/en-US/docs/Web/CSS/ID_selectors -->
+    <ul>
+      <li class="menuItem">First</li>
+      <li id="menu2">Second</li>
+      <li class="menuItem">Third</li>
+    </ul>
+
+    <script>
+      const menuItems = document.querySelectorAll("#menu2");
+      console.info(menuItems);
+    </script>
+  </body>
+</html>

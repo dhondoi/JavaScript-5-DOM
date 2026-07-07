@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Node</title>
+  </head>
+  <body>
+    <!-- Node Method
+● Node memiliki banyak sekali method
+● Method di Node bisa digunakan untuk memanipulasi data Node di dalam Node tersebut, misal
+menambah/menghapus Node children
+● https://developer.mozilla.org/en-US/docs/Web/API/Node#properties -->
+    <ul id="menu">
+      <li id="first">First</li>
+      <li id="second">Second</li>
+      <li id="third">Third</li>
+    </ul>
+    <script>
+      const menu = document.getElementById("menu");
+      menu.removeChild(document.getElementById("first"));
+      menu.removeChild(document.getElementById("second"));
+      menu.removeChild(document.getElementById("third"));
+    </script>
+  </body>
+</html>

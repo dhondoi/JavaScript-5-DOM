@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Node Type</title>
+  </head>
+  <body>
+    <!-- Node Type
+● Saat kita menyeleksi Node menjadi NodeList, kadang kita ingin tahu tipe Node tersebut
+● Apakah Element, TextElement atau yang lainnya
+● Node sendiri memiliki property bernama nodeType, dimana kita bisa melihat tipe dari node
+tersebut
+● https://developer.mozilla.org/en-US/docs/Web/API/Node/nodeType -->
+    Eko Kurniawan Khannedy
+    <!--Ini Komentar-->
+    <h1>Ini Title</h1>
+
+    <script>
+      const nodes = document.body.childNodes;
+      for (let node of nodes) {
+        console.info(`${node} : ${node.nodeType}`);
+      }
+    </script>
+  </body>
+</html>

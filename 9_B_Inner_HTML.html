@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Inner Text</title>
+  </head>
+  <body>
+    <!-- Mengubah Element dengan Inner HTML
+● Salah satu kemampuan dari innerHTML adalah, kita bisa mengubah isi dari children sebuah
+element hanya dengan string
+● Tag yang terdapat di dalam String secara otomatis akan menjadi child element -->
+    <div id="content"></div>
+
+    <script>
+      const content = document.getElementById("content");
+      content.innerHTML =
+        "<h1>Belajar JavaScript DOM</h1><p>Selamat Belajar JavaScript DOM</p>";
+    </script>
+  </body>
+</html>

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Event Target</title>
+  </head>
+  <body>
+    <!-- Global Event Handler
+● Selain menggunakan Event Target, untuk menambahkan Event Handler, kita juga bisa
+menggunakan Global Event Handler
+● Global Event Handler bukanlah sebuah super class, hanya kontrak yang bisa kita gunakan untuk
+menambah event handler sesuai dengan type event nya
+● https://developer.mozilla.org/en-US/docs/Web/API/GlobalEventHandlers -->
+    <input id="clickMe" type="button" value="Click Me!" />
+
+    <script>
+      const button = document.getElementById("clickMe");
+      button.onclick = function () {
+        button.setAttribute("value", "You Already Click Me!");
+        console.log("Button di Click");
+      };
+    </script>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>HTML Element</title>
+  </head>
+  <body>
+    <!-- HTML Element
+● Element merupakan representasi dalam DOM
+● Namun, saat menggunakan HTML, implementasi detail nya sebenarnya adalah HTML Element,
+yaitu turunan dari Element
+● HTML Element memiliki banyak sekali property dan method tambahan selain dari Element DOM
+● Kebanyakan HTML Element memiliki property yang sesuai dengan attribute yang ada pada tag
+html tersebut, oleh karena itu, kadang kita tidak butuh lagi menggunakan method setAttribute dan
+getAttribute
+● https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement -->
+    <a id="link"></a>
+
+    <script>
+      const link = document.getElementById("link");
+      link.href = "https://www.programmerzamannow.com";
+      link.target = "_blank";
+      link.textContent = "Website Programmer Zaman Now";
+    </script>
+  </body>
+</html>

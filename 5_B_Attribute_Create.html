@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Attribute</title>
+  </head>
+  <body>
+    <!-- Membuat Attr
+● Untuk membuat Attr, kita bisa menggunakan document.createAttribute(name)
+● Lalu untuk menambahkannya ke Element, kita bisa gunakan element.setAttributeNode(attr)
+● Atau kita juga bisa langsung membuat Attr langsung dengan name dan value nya menggunakan
+element.setAttribute(name, value) -->
+    <img id="logo" alt="PZN Logo" />
+
+    <script>
+      const logo = document.getElementById("logo");
+
+      // const src = document.createAttribute("src");
+      // src.value = "https://www.programmerzamannow.com/img/pzn.png";
+      // logo.setAttributeNode(src);
+
+      logo.setAttribute(
+        "src",
+        "https://www.programmerzamannow.com/img/pzn.png",
+      );
+    </script>
+  </body>
+</html>

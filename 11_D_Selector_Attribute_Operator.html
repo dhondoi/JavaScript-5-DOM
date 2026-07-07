@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Attribute Selector</title>
+  </head>
+  <body>
+    <!-- Operator di Attribute Selector
+● Kita juga bisa menggunakan operator pada attribut selector
+● Misal [attribute=value], [attribute^=value] dan lain-lain
+● https://developer.mozilla.org/en-US/docs/Web/CSS/Attribute_selectors#syntax -->
+    <div class="eko">EKo</div>
+    <div class="ekokurniawan">Kurniawan</div>
+    <div class="ekokhannedy">Khannedy</div>
+
+    <script>
+      const list = document.querySelectorAll("div[class^=eko]");
+      console.info(list);
+    </script>
+  </body>
+</html>
